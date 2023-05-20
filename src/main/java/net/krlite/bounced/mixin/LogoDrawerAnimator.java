@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * This class is responsible for animating the logo.
  */
 @Mixin(LogoDrawer.class)
-public abstract class LogoDrawerAnimator {
+public class LogoDrawerAnimator {
 	/**
 	 * Applies the animation transformation to the 'MINECRAFT' logo.
 	 */
