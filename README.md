@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-    <img src="https://github.com/KessokuTeaTime/Bounced/blob/artwork/content/bounced-2.1.0.gif?raw=true" />
+    <img src="https://raw.githubusercontent.com/KessokuTeaTime/artwork/main/videos/Bounced/bounced-2.1.0.gif" />
 </p>
 
 ## Compatibility
