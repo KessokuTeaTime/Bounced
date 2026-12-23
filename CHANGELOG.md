@@ -1,7 +1,4 @@
-# Changelog
+### Changes
 
-- Updated for Minecraft 26.2 and Java 25.
-- Added Fabric and NeoForge support through Architectury.
-- Reworked title animation and click handling for Minecraft's extracted GUI renderer.
-- Removed the circular runtime linkage with Splasher.
-- Started the bounce with the first visible title frame and prevented a second bounce after accessibility onboarding.
+- Port to Minecraft 26.3 on Fabric and NeoForge.
+- Fix logo clicks after resizing the window.
