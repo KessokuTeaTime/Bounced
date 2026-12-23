@@ -45,6 +45,7 @@ final class BouncedTest {
 		Bounced.resetWhen(true, 5_500);
 		Bounced.update(5_500, 100);
 		assertEquals(0, Bounced.primaryPosition());
+		assertFalse(Bounced.isIntro(5_500));
 
 		Bounced.push();
 		Bounced.init(true, 6_000);

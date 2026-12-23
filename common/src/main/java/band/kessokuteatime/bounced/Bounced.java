@@ -30,7 +30,7 @@ public final class Bounced {
 	}
 
 	static void init(boolean force, long now) {
-		if (force || !isIntro(now)) {
+		if (shouldAnimate && (force || !isIntro(now))) {
 			initializationTime = now;
 			thresholdOffset = -1;
 			shouldJump = false;
