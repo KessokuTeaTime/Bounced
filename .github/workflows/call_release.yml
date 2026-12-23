@@ -12,4 +12,6 @@ permissions:
 jobs:
   call-workflow:
     uses: KessokuTeaTime/.github/.github/workflows/release.yml@main
+    with:
+      java-version: "25"
     secrets: inherit

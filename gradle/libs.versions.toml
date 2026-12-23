@@ -1,7 +1,7 @@
 [versions]
 maven-group = "band.kessokuteatime"
 archives-name = "bounced"
-mod = "4.1.4"
+mod = "4.1.5"
 
 minecraft = "26.1.2"
 supported-minecraft = "26.1,26.1.1,26.1.2"
@@ -18,7 +18,7 @@ fabric-minecraft-range = ">=26.1 <=26.1.2"
 javafml = "4"
 neoforge = "26.1.2.86"
 neoforge-range = "[26.1.2.86,)"
-neoforge-minecraft-range = "[26.1,26.2)"
+neoforge-minecraft-range = "[26.1.2,26.2)"
 
 splasher = "6.2.4"
 

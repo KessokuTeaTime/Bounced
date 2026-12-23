@@ -93,7 +93,7 @@ publisher {
 	curseID.set(libs.versions.id.curseforge)
 	versionType.set("release")
 	projectVersion.set(project.version.toString())
-	gameVersions.set(libs.versions.supported.minecraft.get().split(","))
+	gameVersions.set(listOf(libs.versions.minecraft.get()))
 	loaders.set(listOf("neoforge"))
 	curseEnvironment.set("client")
 	modrinthDepends.optional("splasher")
